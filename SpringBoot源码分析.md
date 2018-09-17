@@ -1,4 +1,4 @@
-# 源码分析
+# 源码分析 
 
 首先, 需要明确一点, SpringBoot是基于Spring 4+的版本(SpringBoot 2.0基于Spring 5+版本, 需要JDK8). 本身并没有太多新鲜的东西, 而是Spring里面概念. 比如基于注解的Bean加载, 装配, 资源加载等等(@Configuration, @Bean, @ImportResource,@PropertySource )
 
